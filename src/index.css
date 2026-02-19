@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.input {
+  @apply w-full border p-2 mb-3 rounded;
+}
+
+.btn {
+  @apply bg-blue-500 text-white p-2 rounded hover:bg-blue-600 transition;
+}
